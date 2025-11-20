@@ -1,0 +1,619 @@
+type: collection.insomnia.rest/5.0
+name: Requisições
+meta:
+  id: wrk_ebc3ac9dd3d144faa073e2546fae9193
+  created: 1763646380536
+  modified: 1763646380536
+  description: ""
+collection:
+  - url: http://localhost:8080/remedios
+    name: Cadastro de Remédios
+    meta:
+      id: req_d4af7570f150411db8c61510cac6dce8
+      created: 1705670870372
+      modified: 1705702734711
+      isPrivate: false
+      description: ""
+      sortKey: -1705670870372
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"nome": "",
+        	"via" : "ORAL",
+        	"lote": "2",
+        	"quantidade": 10,
+        	"validade": "2024-01-10",
+        	"laboratorio": "MEDLEY"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/8.6.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/remedios
+    name: Lista de Remédios
+    meta:
+      id: req_6ef64d1ca29d457c9fd679bb05c5795f
+      created: 1705679256490
+      modified: 1705681451887
+      isPrivate: false
+      description: ""
+      sortKey: -1705679256490
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/8.6.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/remedios
+    name: Atualizando Remédio
+    meta:
+      id: req_9bca3bc8903940a99aa23f8f6a62988a
+      created: 1705679773196
+      modified: 1705701161577
+      isPrivate: false
+      description: ""
+      sortKey: -1705679773196
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"id": 9,
+        	"nome": "Dipirona"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/8.6.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:8080/remedios/1
+    name: Excluir Remédio
+    meta:
+      id: req_7ed573d3500144bface9816090aa012a
+      created: 1705681399387
+      modified: 1705698592802
+      isPrivate: false
+      description: ""
+      sortKey: -1705681399387
+    method: DELETE
+    body:
+      mimeType: application/json
+      text: ""
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/8.6.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/remedios/inativar/6
+    name: Inativar Remédio
+    meta:
+      id: req_f4799016fb424f6784094273cdcc3651
+      created: 1705683396917
+      modified: 1705701088799
+      isPrivate: false
+      description: ""
+      sortKey: -1705680586291.5
+    method: DELETE
+    body:
+      mimeType: application/json
+      text: ""
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/8.6.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/remedios/ativar/6
+    name: Ativar Remédio
+    meta:
+      id: req_8cd10a8dbe2144438fb0e15958a39670
+      created: 1705695265322
+      modified: 1705701132960
+      isPrivate: false
+      description: ""
+      sortKey: -1705680179743.75
+    method: PUT
+    body:
+      mimeType: application/json
+      text: ""
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/8.6.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/remedios/22
+    name: Consulta Remédio
+    meta:
+      id: req_dbe0ea64ddf3405e991cd713cdf356c8
+      created: 1705699398598
+      modified: 1705700172523
+      isPrivate: false
+      description: ""
+      sortKey: -1705675063431
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/8.6.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/login
+    name: Efetuar Login
+    meta:
+      id: req_452f76fee5cc49688ab5dc107f97377f
+      created: 1705715755668
+      modified: 1763237792703
+      isPrivate: false
+      description: ""
+      sortKey: -1705715755668
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"login": "regis@gmail.com",
+        	"senha": "123456"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/8.6.0
+    authentication:
+      type: basic
+      useISO88591: false
+      username: ""
+      password: ""
+      disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/medicos
+    name: Cadastro de Médicos
+    meta:
+      id: req_02bb27cd3d554a3bb8783f411460a440
+      created: 1761394144689
+      modified: 1763301745487
+      isPrivate: false
+      description: ""
+      sortKey: -1761394144689
+    method: POST
+    body:
+      mimeType: application/json
+      text: |
+        {
+          "nome": "Dr. Felipe Nogueira Martins",
+          "email": "felipe.martins@saudebem.com",
+          "crm": "928547",
+          "especialidade": "CARDIOLO",
+          "telefone": "(41) 99583-2147",
+          "endereco": {
+            "logradouro": "Avenida das Araucárias",
+            "numero": "245",
+            "complemento": "Sala 302",
+            "bairro": "Água Verde",
+            "cidade": "Curitiba",
+            "uf": "PR",
+            "cep": "80240010"
+          }
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.0
+    authentication:
+      type: bearer
+      token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyZWdpc0BnbWFpbC5jb20iLCJpc3MiOiJBUEkgVm9sbC5tZWQiLCJpZCI6MSwiZXhwIjoxNzYzMzA1NDk3fQ.mWuBefBiY7wRvjaiONLhvzg9Rc23emclBkIUPDhT1OY
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/pacientes
+    name: Cadastro de Pacientes
+    meta:
+      id: req_7ff59dd5f802488683bbdbec5e59ecba
+      created: 1761396557833
+      modified: 1762089117152
+      isPrivate: false
+      description: ""
+      sortKey: -1761396557833
+    method: POST
+    body:
+      mimeType: application/json
+      text: |
+        {
+          "nome": "Lucas Ferreira Ramos",
+          "email": "lucas.ferreira.ramos@exemplo.com",
+          "telefone": "(46) 92174-8621",
+          "cpf": "898.279.011-09",
+          "endereco": {
+            "logradouro": "Rua das Flores",
+            "numero": "5938",
+            "complemento": "Casa 2",
+            "bairro": "Comércio",
+            "cidade": "Salvador",
+            "uf": "BA",
+            "cep": "40020030"
+          }
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/medicos
+    name: Lista de Médicos
+    meta:
+      id: req_871b5831bbe748199944b15228ac0994
+      created: 1761496831897
+      modified: 1763298063682
+      isPrivate: false
+      description: ""
+      sortKey: -1761496831897
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.6.2
+    authentication:
+      type: bearer
+      token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyZWdpc0BnbWFpbC5jb20iLCJpc3MiOiJBUEkgVm9sbC5tZWQiLCJpZCI6MSwiZXhwIjoxNzYzMzA1MjUzfQ.Sxm62k_KMN6OUQEdkxpNCTsYkNFl8uTjEHmGD7yVB1k
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/pacientes
+    name: Lista de Pacientes
+    meta:
+      id: req_294004a665dc4e139726ba9ba0bdb65a
+      created: 1761497400976
+      modified: 1763297091870
+      isPrivate: false
+      description: ""
+      sortKey: -1761497400976
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.6.2
+    authentication:
+      type: bearer
+      token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyZWdpc0BnbWFpbC5jb20iLCJpc3MiOiJBUEkgVm9sbC5tZWQiLCJpZCI6MSwiZXhwIjoxNzYzMzA0MjgyfQ.lgcFuN-oEX-dZdDwxh-h8L4pjGJNR7z80kEzC1OWzEo
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/medicos
+    name: Atualizar Médico
+    meta:
+      id: req_57540672f52b4770a8715ab54f6b8eb5
+      created: 1761994942976
+      modified: 1762033492559
+      isPrivate: false
+      description: ""
+      sortKey: -1761446694865
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |
+        {
+          "id": 2,
+          "telefone": "(21) 99658-4723"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.2
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/medicos/1
+    name: Detalhes do Médico
+    meta:
+      id: req_f6c5b75961a74ef2af43682106541122
+      created: 1761999336445
+      modified: 1762087452490
+      isPrivate: false
+      description: ""
+      sortKey: -1761421626349
+    method: GET
+    body:
+      mimeType: application/json
+      text: ""
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.2
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/pacientes
+    name: Atualizar Pacientes
+    meta:
+      id: req_a23d12f26ee7428b9b10e651e5cd12d3
+      created: 1762010126509
+      modified: 1762088264098
+      isPrivate: false
+      description: ""
+      sortKey: -1761395351261
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |
+        {
+          "id": 2,
+          "nome": "Lucas Henrique Amaral"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/pacientes/4
+    name: Excluir Paciente
+    meta:
+      id: req_69134bd0881f45178067252416f88e9e
+      created: 1762011690041
+      modified: 1762087587128
+      isPrivate: false
+      description: ""
+      sortKey: -1761394747975
+    method: DELETE
+    body:
+      mimeType: application/json
+      text: ""
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/pacientes/1
+    name: Detalhar Paciente
+    meta:
+      id: req_2c450dab237544c3a3f069271e6ab1c4
+      created: 1762089400665
+      modified: 1762089406999
+      isPrivate: false
+      description: ""
+      sortKey: -1761394446332
+    method: GET
+    body:
+      mimeType: application/json
+      text: ""
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/login
+    name: Efetuar Login
+    meta:
+      id: req_a39d4d49c3214c61a858191680935bba
+      created: 1762564490460
+      modified: 1763242483960
+      isPrivate: false
+      description: ""
+      sortKey: -1761395954547
+    method: POST
+    body:
+      mimeType: application/json
+      text: |
+        {
+          "login": "regis@gmail.com",
+          "senha": "123456"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/consultas
+    name: Agendar Consulta
+    meta:
+      id: req_246fc60c3f0146c8ae2e1cc2cc18a706
+      created: 1763242274490
+      modified: 1763302581977
+      isPrivate: false
+      description: ""
+      sortKey: -1761497116436.5
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"idPaciente": 2,
+        	"especialidade": "CARDIOLOGIA",
+        	"data": "16/11/2025 10:15"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.2
+    authentication:
+      type: bearer
+      token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyZWdpc0BnbWFpbC5jb20iLCJpc3MiOiJBUEkgVm9sbC5tZWQiLCJpZCI6MSwiZXhwIjoxNzYzMzA1NDk3fQ.mWuBefBiY7wRvjaiONLhvzg9Rc23emclBkIUPDhT1OY
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/consultas
+    name: Cancelamento Consulta
+    meta:
+      id: req_82820c2e07d6447a9050214645a5a372
+      created: 1763301154614
+      modified: 1763302487752
+      isPrivate: false
+      description: ""
+      sortKey: -1761496974166.75
+    method: DELETE
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"idConsulta": 1,
+        	"motivo": "PACIENTE_DESISTIU"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.2
+    authentication:
+      type: bearer
+      token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyZWdpc0BnbWFpbC5jb20iLCJpc3MiOiJBUEkgVm9sbC5tZWQiLCJpZCI6MSwiZXhwIjoxNzYzMzA1NDk3fQ.mWuBefBiY7wRvjaiONLhvzg9Rc23emclBkIUPDhT1OY
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_0e8597095a0f48b4bb113c662a1fa8a4
+    created: 1705670849959
+    modified: 1763226196421
+  cookies:
+    - id: c7fa73d8-303a-4c85-a304-db9139d09eb3
+      key: JSESSIONID
+      value: 5424377F256C44C8E68406929F1D4829
+      domain: localhost
+      path: /
+      secure: false
+      httpOnly: true
+      hostOnly: true
+environments:
+  name: Base Environment
+  meta:
+    id: env_39d587a65e3d47f9937724cc594013e5
+    created: 1705670849916
+    modified: 1705670849916
+    isPrivate: false
